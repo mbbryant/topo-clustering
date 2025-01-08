@@ -50,6 +50,7 @@ Clearly define the license under which the repository's work is shared.
 - [ ] Create a directory for research results/outcomes to share (?)
 - [ ] Connect repo with Zenodo
 - [ ] Add cff file for citation
+- [ ] create yml file
 
 
 
