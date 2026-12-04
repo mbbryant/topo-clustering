@@ -5,52 +5,43 @@
 
 ## About
 
-Motivation and background in a nutshell.
+This repository contains notebook demos of methods for clustering topographic profiles using k-means. The aim is to provide a general framework that can be adapted/modified for different use cases.
 
 
 ## The Team
 
-- **Members:** List of team members and their roles in the project.
-- **Roles & Responsibilities:** [Team Directory](link-to-directory) outlines roles, responsibilities and their ways of working.
+- **Members:** Marnie Bryant, owner
 
 ## Contributing
 
 - **Guidelines:** [Contribution Guidelines](link-to-guidelines) for contributors.
-- **Code of Conduct:** [Code of Conduct](link-to-coc) ensures a respectful project environment.
-
+  
 ## Licensing
 
-Clearly define the license under which the repository's work is shared.
-(Example: This project is licensed under the MIT License - see the LICENSE.md file for details.)
+This project is liscenced under the GNU General Public Licence - see the LICENSE.md file for details.
 
 ## Citing & Acknowledgement
 
-- **Citation Instructions:** How to cite the project.
-- **Acknowledgment:** This repository uses the template created and maintained by *The Turing Way* team members and shared under CC-BY 4.0 for reuse: https://github.com/alan-turing-institute/reproducible-project-template.
+- **Citation Instructions:** cite as Bryant, Marnie (2026). topo-clustering. https://github.com/mbbryant/topo-clustering
+- **Acknowledgment:** This repository adpts the template created and maintained by *The Turing Way* team members and shared under CC-BY 4.0 for reuse: https://github.com/alan-turing-institute/reproducible-project-template.
+
+Transect_preprocessing.ipynb uses a modified version of the CliffDelineaTool program:
+Swirad Z.M. & Young A.P. 2022. CliffDelineaTool v1.2.0: an algorithm for identifying coastal cliff base and top positions. Geoscientific Model Development 15: 1499–1512. https://doi.org/10.5194/gmd-15-1499-2022
+
 
 ## Contact
 
-- **Reach Out:** Contact details for questions, feedback, or ideas.
+- **Reach Out:** Contact details for questions, feedback, or ideas: Marnie Bryant, bryantmarnieb@gmail.com
 
 
-🎯 Roadmap
----
 
-### Checklist for setting an online repository 
 
-- [ ] Add a README file
-- [ ] Add a [CONTRIBUTING](CONTRIBUTING.md) file
-- [ ] Add a [LICENSE](LICENSE.md)
-- [ ] Add a [Code of Conduct](CODE_OF_CONDUCT.md)
-- [ ] Install [all-contributors](https://allcontributors.org/) bot
-- [ ] .gitignore file (choose from a template)
-- [ ] Issue templates
-    - [ ] Optionally Install [Welcome/behavior](https://github.com/behaviorbot/welcome) bot (see The Turing Way [config](https://github.com/alan-turing-institute/the-turing-way/blob/main/.github/config.yml))
-- [ ] Create a directory for research analysis
-- [ ] Create a directory for research results/outcomes to share (?)
-- [ ] Connect repo with Zenodo
-- [ ] Add cff file for citation
-- [ ] create yml file
+
+<!-- [ ] Add a [Code of Conduct](CODE_OF_CONDUCT.md) -->
+<!--  [ ] Issue templates -->
+<!-- [ ] Connect repo with Zenodo -->
+<!--  [ ] Add cff file for citation -->
+<!--  [ ] create yml file -->
 
 
 
